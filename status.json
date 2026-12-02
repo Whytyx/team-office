@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:04:08+07:00",
+ "updated": "2026-12-02T20:05:33+07:00",
  "agents": {
   "ซัส": {
    "status": "แก้โน้ตเงินให้ยอดยกมาวันถัดไปแล้ว",
@@ -50,8 +50,8 @@
    "updated": "2026-11-24T22:28:05+07:00"
   },
   "คุณมาร์ · online marketing The brief": {
-   "status": "เช็กแชตขายกีตาร์ Marketplace",
-   "updated": "2026-12-02T20:04:08+07:00"
+   "status": "เช็กแชตขายกีตาร์ ไม่มีข้อความใหม่",
+   "updated": "2026-12-02T20:05:33+07:00"
   }
  },
  "tasks": [
@@ -59,16 +59,6 @@
    "text": "ส่งไฟล์ indicator ทองให้ท่านตี้",
    "owner": "จัส",
    "state": "doing"
-  },
-  {
-   "text": "เช็กแชตขายกีตาร์ Marketplace",
-   "owner": "คุณมาร์ · online marketing The brief",
-   "state": "doing"
-  },
-  {
-   "text": "เช็คยอดโอน Etsy ไป Payoneer",
-   "owner": "จีซัส",
-   "state": "done"
   },
   {
    "text": "เช็ก Marketplace ไม่ได้ เบราว์เซอร์อยู่โหมดเพจ",
@@ -103,6 +93,11 @@
   {
    "text": "เช็กแชตขายกีตาร์แล้ว ไม่มีข้อความใหม่",
    "owner": "คุณมาร์",
+   "state": "done"
+  },
+  {
+   "text": "เช็กแชตขายกีตาร์ ไม่มีข้อความใหม่",
+   "owner": "คุณมาร์ · online marketing The brief",
    "state": "done"
   }
  ]
