@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:00:31+07:00",
+ "updated": "2026-12-02T12:01:42+07:00",
  "agents": {
   "ซัส": {
    "status": "แก้โน้ตเงินให้ยอดยกมาวันถัดไปแล้ว",
@@ -50,8 +50,8 @@
    "updated": "2026-11-24T22:28:05+07:00"
   },
   "คุณมาร์ · online marketing The brief": {
-   "status": "เช็กแชตขายกีตาร์ Marketplace",
-   "updated": "2026-12-02T12:00:31+07:00"
+   "status": "เช็กแชตกีตาร์ ยังไม่มีข้อความใหม่",
+   "updated": "2026-12-02T12:01:42+07:00"
   }
  },
  "tasks": [
@@ -59,16 +59,6 @@
    "text": "ส่งไฟล์ indicator ทองให้ท่านตี้",
    "owner": "จัส",
    "state": "doing"
-  },
-  {
-   "text": "เช็กแชตขายกีตาร์ Marketplace",
-   "owner": "คุณมาร์ · online marketing The brief",
-   "state": "doing"
-  },
-  {
-   "text": "การ์ดพยุงหุ้นเอเชีย 11:30",
-   "owner": "พิก",
-   "state": "done"
   },
   {
    "text": "แก้โน้ตเงินให้ยอดยกมาวันถัดไปแล้ว",
@@ -102,6 +92,11 @@
   },
   {
    "text": "เช็กแชตขายกีตาร์ Marketplace แล้ว",
+   "owner": "คุณมาร์ · online marketing The brief",
+   "state": "done"
+  },
+  {
+   "text": "เช็กแชตกีตาร์ ยังไม่มีข้อความใหม่",
    "owner": "คุณมาร์ · online marketing The brief",
    "state": "done"
   }
